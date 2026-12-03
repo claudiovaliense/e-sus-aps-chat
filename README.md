@@ -1,7 +1,7 @@
 # APS-RAG-Benchmark: Um Recurso Inicial para Avaliação de RAG na Atenção Primária à Saúde
 
 Link Article:
-[https://aclanthology.org/2026.uncertainlp-main.41/](https://sol.sbc.org.br/index.php/sbbd/article/view/44051)
+https://sol.sbc.org.br/index.php/sbbd/article/view/44051
 
 Code in Colab:
 [![View on GitHub](https://img.shields.io/badge/View%20Notebook-GitHub-black?logo=github)](https://github.com/claudiovaliense/e-sus-aps-chat/blob/main/code_esus_aps.ipynb)
